@@ -1,3 +1,4 @@
+
 # Student Guide MCP (Agent-First Coaching)
 
 > Part of the LXD MCP Suite — a cohesive set of MCP servers for learning experience design (coaching, Kanban, stories, and optional LLM adapters).
@@ -24,3 +25,5 @@ python3 mcp_server.py
 Config:
 - GUIDE_DB_PATH: path to SQLite (default .local_context/draftguide.db if present)
 - GUIDE_USE_LLM=1: enable on-box LLM tailoring (optional; strict JSON, no drafting)
+
+> Internal Use Only — not licensed for external distribution or hosting.
